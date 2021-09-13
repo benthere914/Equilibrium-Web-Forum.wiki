@@ -1,1 +1,1 @@
-Welcome to the medium-clone-equilibrium wiki!
+[Feature List](https://github.com/benthere914/medium-clone-equilibrium/wiki/Feature-List)
