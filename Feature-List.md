@@ -9,7 +9,11 @@ Equilibrium is a platform for user to share stories about outdoor related activi
       2. Profile Picture
    2. ## Feed
        1. Post Cards
-          1. 
+          1. Title
+          2. Description
+          3. Author
+          4. Main Image
+          5. Follow
    3. ## Follows
    4. ## Blog Post
    5. ## Comments
