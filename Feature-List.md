@@ -6,7 +6,6 @@ Equilibrium is a platform for user to share stories about outdoor related activi
       * Logged in users can update username
       * Logged in users update password)
       * Logged in users can delete their accounts
-      
       * Logged out users can Log In
       * Logged out users can create an account
    2. ## Profile page
