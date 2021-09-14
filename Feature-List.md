@@ -16,16 +16,6 @@ Equilibrium is a platform for user to share stories about outdoor related activi
       * Logged out users can see other profile pages
 ## Feed
       * Logged in users can see posts that they follow
-
-
-
-
-1. Post Cards
-          1. Title
-          2. Description
-          3. Author
-          4. Main Image
-          5. Follow
       * Logged in and logged out users can filter posts by certain criteria (example: date, relevance, etc)
       * Logged out users can view top / most-liked posts
 ## Follows
@@ -48,6 +38,15 @@ Equilibrium is a platform for user to share stories about outdoor related activi
       * Logged in users can create likes
       * Authenticated users can delete likes
       * All users can view likes
+
+
+
+1. Post Cards
+          1. Title
+          2. Description
+          3. Author
+          4. Main Image
+          5. Follow
 
 
    
