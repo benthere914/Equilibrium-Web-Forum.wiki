@@ -46,15 +46,5 @@ Equilibrium is a platform for user to share stories about outdoor related activi
 * Authenticated users can delete likes
 * All users can view likes
 
-
-
-1. Post Cards
-          1. Title
-          2. Description
-          3. Author
-          4. Main Image
-          5. Follow
-
-
    
 
