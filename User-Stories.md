@@ -43,8 +43,7 @@
 * As an authenticated user I want to be able to edit my profile so I can personalize my account.
     * Whenever I click on _edit profile_ from my profile page
         * I want the webpage to display a form where I can edit my **username**, **email**, **password**, **color theme** (light or dark), and **biography.**
-
-                * When I want to change my password I want the webpage to require password confirmation in order to successfully change it.
+    * When I want to change my password I want the webpage to require password confirmation in order to successfully change it.
                         * If password confirmation is unsuccessful I want the webpage to display the error message.
 ### Delete Account
 * As an authenticated user I want to be able to delete my account so I can remove myself from the site.
