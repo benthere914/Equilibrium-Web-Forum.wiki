@@ -2,7 +2,7 @@
 Equilibrium is a platform for user to share stories about outdoor related activities.
 
 ## [Feature List](https://github.com/benthere914/medium-clone-equilibrium/wiki/Feature-List)
-
 List of features needed for CRUD operations.
 
 ## [User Stories](https://github.com/benthere914/medium-clone-equilibrium/wiki/User-Stories)
+List of user stories for each feature and their respective acceptance criteria
