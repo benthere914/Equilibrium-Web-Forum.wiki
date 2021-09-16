@@ -57,17 +57,46 @@
                     * I want the webpage to log me out for security purposes.
 ## Blog Posts
 ### View Blog Posts
-* As any user I want to be able to view all blog posts in order to view content.
+* As any user I want to be able to view all blog posts(feed) in order to view content.
+   * When I click on a blog post I want the webpage to redirect me to the specific post's page.
    * If logged in 
        * I want the webpage to display my customized feed on the **homepage**.
    * If not logged in
        * I want the webpage to display a popular posts feed on the **homepage**.
-   * When I click on a blog post I want the webpage to redirect me to the specific post's page.
+### View Specific Blog Posts
+* As any user I want to be able to select a specific blog post in order to view its full content. (view specific blog)
        * On the blog post page I want the webpage to display
            * The blog post which contains...
-              * **Blog Title**, **Description**, **Author**, **Main Content**, **Comments** and **Follow Button**.
-Post Cards 1. Title 2. Description 3. Author 4. Main Image 5. Follow
+              * **Blog Title**, **Description**, **Author**, **Main Content**, **Comments**, **Follow Button**, and **Upvote Button**. 
+### Create Blog Posts
+* As an authenticated user I want to be able to create, edit, delete blog posts in order to share my thoughts. (create blog post)
+   * In the top nav-bar I will be able to click a button to navigate to a form that allows me to create a blog post. 
+     * The form to create a post will require a title, body, and ability to tag topics with the post. 
+        -BONUS: When I tag topics I want the ability to style the blog post around the topic with a pre-set image. 
+   * On a blog post card (main feed) there will be a (...) icon that appears on **my** blog posts that allows me to access edit and delete buttons 
+   * On a blog post's page that belongs to me there will be edit and delete buttons.
+   * The edit button will navigate me to a form with my blog posts info pre-filled. 
+   * After clicking the delete button I will be prompted to confirm my request. 
+### Up Vote
+* As an authenticated user I want to be able to upvote/downvote blog posts in order to express my feelings toward a post .
+   * When signed in when I click on the upvote or downvote buttons it will increase the number displayed on the post. (button will be available from both the feed and the individual blog post.)
+  * As an unauthenticated user If I click an upvote/downvote button I will be prompted to sign in/ sign-up.
 
+### Comments
+* As an authenticated user I want to be able to create, edit, delete comments on blog posts in order add to the conversation. (comments)
+  *From the individual post I will be able to write in a text input box and press a submit button that will add to the existing comments.
+  * From the comments section a comment that belongs to me will have a (...) icon that will show edit and delete buttons. 
+     * When I click the edit button I want my comment to change into a text box with my comment pre-filled. 
+     * When I click the delete button I want to be asked to confirm my request, after which the comment will be removed from the comment feed.
+
+### Filter Feed
+* As any user I want to be able to be able to select how my feed is displayed based on topics. 
+   * I want ability to change the ordering of the feed, via a drop down menu, based on either popular (upvotes), topics, or chronologically. 
+   
+
+### Following 
+* As an authenticated user I want to be able to follow topics and authors in order to customize my content feed. 
+  * From the main feed I will be able to select from a group of topics to follow. 
 
 
 ---USER STORIES---
