@@ -51,20 +51,20 @@
 ## `UserFollows`
 | Column Name    | Data Type   | Details                  |
 | -------------- | ----------- | ------------------------
-| userId         | integer     | not null, indexed, primary key, foreign key
-| followId       | integer     | not null, indexed, primary key, foreign key
+| id             | integer     | not null, primary key
+| userId         | integer     | not null, foreign key
+| followId       | integer     | not null, foreign key
 
-* index on `userId, followId`
 * `userId` references `Users` table
 * `followId` references `Users` table
 
 ## `TopicFollows`
 | Column Name    | Data Type   | Details                  |
 | -------------- | ----------- | ------------------------
-| userId         | integer     | not null, indexed, primary key, foreign key
-| topicId        | integer     | not null, indexed, primary key, foreign key
+| id             | integer     | not null, primary key
+| userId         | integer     | not null, foreign key
+| topicId        | integer     | not null, foreign key
 
-* index on `userId, topicId`
 * `userId` references `Users` table
 * `topicId` references `Topics` table
 
