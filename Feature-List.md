@@ -23,11 +23,9 @@ Equilibrium is a platform for user to share stories about outdoor related activi
 * Logged out users can view top / most-liked posts
 
 ## Follows
-* Logged in users can see people that they follow
 * Logged in users can see topics that they follow
-* Logged in users can follow people
-* Logged in users can unfollow people
 * Logged in users can follow topics
+* Logged in users can unfollow topics
 
 ## Blog Post
 * Logged in users can create new posts
