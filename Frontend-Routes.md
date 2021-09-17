@@ -49,4 +49,10 @@ This page displays the form for editing an existing post.
 * `GET /posts/:id/edit`
 * `POST /posts/:id/edit`
 
+## `/user/:username`
+This page displays the profile page.
+
+* `GET /user/:username`
+* `POST /user/:username`
+
 
