@@ -6,3 +6,5 @@ List of features needed for CRUD operations.
 
 ## [User Stories](https://github.com/benthere914/medium-clone-equilibrium/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
+
+## [Database Schema](https://github.com/benthere914/medium-clone-equilibrium/wiki/Database-Schema)
