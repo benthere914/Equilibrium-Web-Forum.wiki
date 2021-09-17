@@ -1,5 +1,5 @@
 # Welcome to the Equilibrium Wiki
-Equilibrium is a platform for user to share stories about outdoor related activities.
+Equilibrium is a platform for users to share stories about outdoor related activities.
 
 ## [Feature List](https://github.com/benthere914/medium-clone-equilibrium/wiki/Feature-List)
 List of features needed for CRUD operations.
