@@ -39,6 +39,7 @@ Specific Post Page
 This page displays a specific blog post.
 
 * `GET /posts/:id`
+* `DELETE /posts/:id`
 
 ## `/posts/:id/edit`
 Edit Post Page
