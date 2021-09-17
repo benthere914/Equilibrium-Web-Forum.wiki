@@ -8,3 +8,4 @@ List of features needed for CRUD operations.
 List of user stories for each feature and their respective acceptance criteria
 
 ## [Database Schema](https://github.com/benthere914/medium-clone-equilibrium/wiki/Database-Schema)
+Schema of the PostgreSQL database
