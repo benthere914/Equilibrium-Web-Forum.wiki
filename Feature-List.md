@@ -1,5 +1,5 @@
 # Equilibrium
-Equilibrium is a platform for user to share stories about outdoor related activities.
+Equilibrium is a platform for users to share stories about outdoor related activities.
 ## Account
 
 * Logged in users can view their username
