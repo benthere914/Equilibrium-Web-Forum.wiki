@@ -9,3 +9,4 @@ List of user stories for each feature and their respective acceptance criteria
 
 ## [Database Schema](https://github.com/benthere914/medium-clone-equilibrium/wiki/Database-Schema)
 Schema of the PostgreSQL database
+* [Rendered Image View of Schema](https://dbdiagram.io/embed/6143d5a8825b5b0146062987)
