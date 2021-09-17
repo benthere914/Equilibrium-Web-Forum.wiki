@@ -4,12 +4,8 @@
 | Column Name    | Data Type   | Details                  |
 | -------------- | ----------- | ------------------------
 | id             | integer     | not null, primary key
-| firstName      | string      | not null
-| lastName       | string      | not null
-| username       | string      | not null
-| email          | string      | not null, indexed, unique
+| username       | string      | not null, indexed, unique
 | hashedPassword | string      | not null
-| colorTheme     | int         | not null, default: 0
 | createdAt      | timestamp   | not null
 | updatedAt      | timestamp   | not null
 
