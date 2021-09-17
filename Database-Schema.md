@@ -48,13 +48,23 @@
 * `userId` references `Users` table
 * `postId` references `Posts` table
 
-## `Follows`
+## `UserFollows`
 | Column Name    | Data Type   | Details                  |
 | -------------- | ----------- | ------------------------
-| id             | integer     | not null, primary key
-| userId         | integer     | not null, foreign key
-| topicId        | integer     | not null, foreign key
+| userId         | integer     | not null, indexed, primary key, foreign key
+| followId       | integer     | not null, indexed, primary key, foreign key
 
+* index on `userId, followId`
+* `userId` references `Users` table
+* `followId` references `Users` table
+
+## `TopicFollows`
+| Column Name    | Data Type   | Details                  |
+| -------------- | ----------- | ------------------------
+| userId         | integer     | not null, indexed, primary key, foreign key
+| topicId        | integer     | not null, indexed, primary key, foreign key
+
+* index on `userId, topicId`
 * `userId` references `Users` table
 * `topicId` references `Topics` table
 
