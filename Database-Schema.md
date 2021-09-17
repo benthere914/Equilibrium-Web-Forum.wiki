@@ -1,5 +1,5 @@
 # **Database Schema**
-
+>[Rendered Image View of Schema](https://dbdiagram.io/embed/6143d5a8825b5b0146062987)
 ## `Users`
 | Column Name    | Data Type   | Details                  |
 | -------------- | ----------- | ------------------------
