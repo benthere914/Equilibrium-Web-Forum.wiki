@@ -82,19 +82,20 @@
     * When signed in when I click on the upvote or downvote buttons it will increase the number displayed on the post. (button will be available from both the feed and the individual blog post.)
     * As an unauthenticated user If I click an upvote/downvote button I will be prompted to sign in/ sign-up.
 
-### Comments
+## Comments
 * As an authenticated user I want to be able to create, edit, delete comments on blog posts in order add to the conversation.
     * From the individual post I will be able to write in a text input box and press a submit button that will add to the existing comments.
     * From the comments section a comment that belongs to me will have a (...) icon that will show edit and delete buttons. 
      * When I click the edit button I want my comment to change into a text box with my comment pre-filled. 
      * When I click the delete button I want to be asked to confirm my request, after which the comment will be removed from the comment feed.
 
+## Feed
 ### Filter Feed
 * As any user I want to be able to be able to select how my feed is displayed based on topics. 
     * I want ability to change the ordering of the feed, via a drop down menu, based on either popular (upvotes), topics, or chronologically. 
    
 
-### Following 
+## Following 
 * As an authenticated user I want to be able to follow topics and authors in order to customize my content feed. 
     * From the main feed I will be able to select from a group of topics to follow. 
 
