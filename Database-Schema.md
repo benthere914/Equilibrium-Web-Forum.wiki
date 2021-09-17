@@ -5,6 +5,8 @@
 | -------------- | ----------- | ------------------------
 | id             | integer     | not null, primary key
 | username       | string      | not null, indexed, unique
+| biography      | string      | default: "Equilibrium Author"
+| img_url        | string      | 
 | hashedPassword | string      | not null
 | createdAt      | timestamp   | not null
 | updatedAt      | timestamp   | not null
