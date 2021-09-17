@@ -89,8 +89,7 @@
      * When I click the edit button I want my comment to change into a text box with my comment pre-filled. 
      * When I click the delete button I want to be asked to confirm my request, after which the comment will be removed from the comment feed.
 
-## Feed
-### Filter Feed
+## Filter Feed
 * As any user I want to be able to be able to select how my feed is displayed based on topics. 
     * I want ability to change the ordering of the feed, via a drop down menu, based on either popular (upvotes), topics, or chronologically. 
    
