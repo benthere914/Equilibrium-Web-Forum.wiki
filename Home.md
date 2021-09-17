@@ -14,3 +14,7 @@ Schema of the PostgreSQL database
 ## [API Documentation](https://github.com/benthere914/medium-clone-equilibrium/wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
+## [Frontend Routes](https://github.com/benthere914/medium-clone-equilibrium/wiki/Frontend-Routes)
+Routes that return an HTML page that the user can interact with
+
+
