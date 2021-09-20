@@ -18,7 +18,7 @@
 | -------------- | ----------- | ------------------------
 | id             | integer     | not null, primary key
 | name           | string      | not null
-| theme_url      | string      | not null
+
 
 ## `Posts`
 | Column Name    | Data Type   | Details                  |
@@ -28,6 +28,7 @@
 | topicId        | integer     | foreign key
 | title          | string      | not null
 | content        | string      | not null
+| img_url        | string      | not null
 | createdAt      | timestamp   | not null
 | updatedAt      | timestamp   | not null
 
