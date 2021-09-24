@@ -4,6 +4,7 @@ Equilibrium is a platform for users to share stories about outdoor related activ
 
 * Logged in users can view their username
 * Logged in users can update username
+* Logged in users can update their bio
 * Logged in users update password)
 * Logged in users can delete their accounts
 * Logged out users can Log In
@@ -12,8 +13,7 @@ Equilibrium is a platform for users to share stories about outdoor related activ
 ## Profile page
 * Logged in users can see their recent Posts
 * Logged in users can see & change their profile Picture
-* Logged in users can see & change their bio
-* Logged in users can see & change their social network links
+* Logged in users can see their bio
 * Logged out users can not see their profile page - no Button to that page / 404 error if reached
 * Logged out users can see other profile pages
 
